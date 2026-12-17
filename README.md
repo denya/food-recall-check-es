@@ -1,5 +1,7 @@
 # food-recall-check
 
+![¿Lo que compras está en alerta alimentaria? Tu asistente de IA lo revisa cada semana por ti](assets/preview.png)
+
 A weekly food-recall check for your AI assistant. It reads the official food-safety alerts in **Spain** (AESAN) and **Catalonia** (ACSA), plus EU RASFF notifications that concern Spain, and compares them with what you actually buy. Then it tells you, in your language:
 
 - ⚠️ **BOUGHT**: you bought a recalled product, or it is in an order on the way. Do not eat it, check the lot and date, return it.
