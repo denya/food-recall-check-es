@@ -1,6 +1,6 @@
 ---
 name: food-recall-check
-description: Checks the official food-safety alerts published in Spain and Catalonia (AESAN, ACSA, EU RASFF) against what the user and their household actually buy, using receipts, order history, emails, photos or a simple list. Sorts each hit into BOUGHT (same brand and product, do not eat), CLOSE (same brand or a similar product, be careful) or CLEAN WEEK. Use for a weekly food recall or food alert check, when the user asks whether something they bought was recalled, or when setting up a recurring Friday check.
+description: Checks official food-safety alerts published in Spain and Catalonia (AESAN, ACSA, EU RASFF) against what the household buys, using receipts, order history, emails, photos, or a simple list. Sorts each hit into BOUGHT, CLOSE, or CLEAN. Use for recurring recall checks or when asked whether a purchased item was recalled.
 license: MIT
 compatibility: Needs web access to read public alert pages. Works in any assistant that supports Agent Skills (SKILL.md).
 metadata:
@@ -10,16 +10,16 @@ metadata:
 
 # Food recall check (Spain and Catalonia)
 
-Every week, compare the official food alerts with what this household buys, and tell the user plainly if anything they have at home, or in an order on the way, has been recalled.
+Compare official food-safety alerts with what this household buys, and tell the user plainly if anything they have at home, or in an order on the way, has been recalled.
 
 This skill only reads. It never contacts a store, cancels an order, posts anything or sends messages to anyone except the user.
 
 ## 1. Schedule
 
-- Recommend **once a week, Friday morning** (Europe/Madrid), as a scheduled task or routine in the assistant.
+- Offer a **recurring check** on whatever day and time suits the user (for example weekly in their local time, Europe/Madrid), as a scheduled task or routine in the assistant.
+- Also support **on-demand** checks whenever they ask ("check food alerts").
 - Each run covers alerts published or updated **since the previous run**, plus a 2-day overlap so late updates are not missed. On the first run, cover the last 30 days.
 - Alerts are often **extended** later ("Ampliación de información", "Ampliació de l'alerta") with more lots, brands or dates. Treat an extension as new and re-check it.
-- If the assistant cannot schedule tasks, tell the user they can ask for the check whenever they like ("check food alerts").
 
 ## 2. Sources
 
@@ -33,7 +33,7 @@ Read the official sources first. News articles are only a pointer; always confir
 
 More detail, including how to read each page and the ES/CA keywords, is in [references/sources.md](references/sources.md).
 
-If a source cannot be read (blocked, down, layout changed), say so in the report instead of pretending the week was clean. Search the web for the agency name plus "alerta" / "alerta alimentària" and the current month as a fallback, and confirm on an official page.
+If a source cannot be read (blocked, down, layout changed), say so in the report instead of pretending the period was clean. Search the web for the agency name plus "alerta" / "alerta alimentària" and the current month as a fallback, and confirm on an official page.
 
 ## 3. Know what the user buys
 
@@ -88,7 +88,7 @@ Write in the **user's language** (Spanish, Catalan, English or whatever they use
 
 - **BOUGHT**: be blunt and put it first. Name the product, brand, store and purchase date, the hazard, what to do (do not eat it, check lot and best-before date, return it to the store or cancel or refuse the delivery), and the official link.
 - **CLOSE**: one line per item: what is close, why, what to check, and a safe alternative (another brand of the same product not named in the alert).
-- **CLEAN WEEK**: one short line saying no alert this week matches their purchases, and which sources were checked.
+- **CLEAN**: one short line saying no alert in this window matches their purchases, and which sources were checked.
 
 If a source failed, add one line saying which one.
 

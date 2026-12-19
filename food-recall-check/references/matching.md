@@ -53,8 +53,8 @@ BOUGHT:
 CLOSE:
 > Ojo: {producto_comprado} es de la misma marca que {producto_retirado}, pero no está en la alerta. Si aún lo tienes, comprueba marca y lote. Alternativa segura: {alternativa}.
 
-CLEAN WEEK:
-> ✅ Semana limpia: ninguna alerta alimentaria de esta semana coincide con tus compras (AESAN, ACSA{, RASFF}).
+CLEAN:
+> ✅ Limpio: ninguna alerta alimentaria de esta ventana coincide con tus compras (AESAN, ACSA{, RASFF}).
 
 ### Catalan
 
@@ -68,8 +68,8 @@ BOUGHT:
 CLOSE:
 > Compte: {producte_comprat} és de la mateixa marca que {producte_retirat}, però no és a l'alerta. Si encara el tens, comprova marca i lot. Alternativa segura: {alternativa}.
 
-CLEAN WEEK:
-> ✅ Setmana neta: cap alerta alimentària d'aquesta setmana coincideix amb les teves compres (ACSA, AESAN{, RASFF}).
+CLEAN:
+> ✅ Net: cap alerta alimentària d'aquesta finestra coincideix amb les teves compres (ACSA, AESAN{, RASFF}).
 
 ### English
 
@@ -83,8 +83,8 @@ BOUGHT:
 CLOSE:
 > Heads-up: {bought_product} is from the same brand as {recalled_product}, but is not listed in the alert. If you still have it, check brand and lot. Safe alternative: {alternative}.
 
-CLEAN WEEK:
-> ✅ Clean week: no food alert this week matches your purchases (AESAN, ACSA{, RASFF}).
+CLEAN:
+> ✅ Clean: no food alert in this window matches your purchases (AESAN, ACSA{, RASFF}).
 
 ### Disclaimer line (append when there is a BOUGHT or CLOSE item)
 
